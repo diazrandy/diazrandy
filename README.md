@@ -1,93 +1,61 @@
-# Hola, soy Randy Díaz 👋
+# Hi, I'm Randy Díaz 👋
 
-> **De analizar yacimientos a dirigir tiendas, y ahora a aprender a programar. Siempre me ha tocado decidir con datos incompletos; en 42 Madrid construyo las herramientas para hacerlo mejor.**
-> 
-> **From analyzing reservoirs to running stores, and now learning to code. I've always had to decide with incomplete data; at 42 Madrid I'm building the tools to do it better.**
+> **From reading reservoirs to running stores, and now building the tools to decide better. The terrain changes; the job is the same: turning messy signals into decisions that move results.**
 
-<details open>
-<summary><b>🇪🇸 Español</b></summary>
+**English** · [Español](README.es.md)
 
-## 🧭 El hilo conductor
-Primero fue el **subsuelo**, luego la **tienda**, ahora el **código**. El terreno cambia, pero el trabajo es el mismo: convertir señales confusas en decisiones que mueven resultados.
+`Retail Operations` · `Store Leadership` · `Commercial Planning` · `Omnichannel` · `Data & BI` · `Python` · `42 Madrid`
 
-| Etapa | Qué leía | Qué decidía |
+## 🧭 Three terrains, one skill
+
+| Terrain | What I read | What I decided |
 |---|---|---|
-| 🪨 **Geología · PDVSA** | Datos de pozos y petrofísica, modelos 3D del subsuelo | Cómo caracterizar un yacimiento y dónde proponer pozos con información incompleta |
-| 🛍️ **Retail · Zara, H&M, IKEA, adidas, Apple** | Ventas, stock, conversión, ticket medio, UPT | Qué mover, a quién reforzar, cómo abrir y escalar |
-| 💻 **Software · 42 Madrid** | Problemas sin solución dada | Cómo construir sistemas que automaticen esas decisiones |
+| 🪨 **Subsurface · PDVSA, Venezuela** | Wells, petrophysics, 3D structural and static models | How to characterize reservoirs and propose wells with incomplete information |
+| 🛍️ **Store floor · Zara, H&M, IKEA, adidas, Apple** | Sales, stock, conversion, average ticket, UPT, commercial calendar | What to move, who to back, how to open, scale and sell more |
+| 💻 **Code · 42 Madrid** | Problems with no given solution, memory, algorithms | How to build systems that automate those decisions |
 
-## 🛍️ Resultados en retail
-- 🏬 Abrí **H&M Mall Plaza Norte** como Commercial Manager (Santiago, 2019).
-- 📈 Campañas omnicanal en **IKEA Chile**: **+68 % ventas online** y **+46 % margen bruto** en 18 meses.
-- 🇨🇱 Parte del equipo que abrió la **primera tienda IKEA de Sudamérica** (2022).
-- 👟 **Subdirector de tienda** en adidas (2024) y 🍎 **Sales Specialist** en Apple Puerta del Sol, la tienda insignia de Apple en España (2025).
-- 👥 Equipos de más de 15 personas, gestionados con KPIs reales.
+My first school was deciding with imperfect data underground. The second was doing it every morning in a store, with the team waiting. The third is building the tool so that decision arrives in seconds.
 
-## 🪨 Antes del retail
-**Ingeniero geólogo en PDVSA (Venezuela):** petrofísica, caracterización de yacimientos y modelado 3D estructural y estático en la Faja Petrolífera del Orinoco y San Tomé Gas. Mi primera escuela en tomar decisiones con datos imperfectos.
+## 📈 Retail results
 
-## 🌱 Dónde estoy ahora
-Acabo de empezar mi camino en **42 Madrid** (Fundación Telefónica) y estoy construyendo la base desde cero, sin atajos:
-- ✅ Superé la **Piscina**, 26 días intensivos de C, donde fui líder de equipo en retos de código.
-- 🔧 **Common Core** en marcha: C de bajo nivel, gestión de memoria, algoritmos y estructuras de datos.
-- 🛠️ **C · Shell · Python · Git · Linux**
-- 🤝 Aprendizaje entre iguales: defiendo mi código ante compañeros y reviso el suyo.
-
-Prefiero aprender los fundamentos bien antes que enseñar proyectos a medias. Iré publicando aquí lo que construya fuera del currículo.
-
-## 🚀 Hacia dónde voy
-Quiero trabajar donde **negocio y datos se encuentran**: analítica de retail, BI, planificación de demanda y automatización de operaciones con IA. Mi foco: **previsión de stock, análisis de ventas y planificación comercial con datos e IA.**
-
-## 🎯 Qué aporto según el rol
-- **Perfil comercial/operaciones:** alguien que ya ha abierto tiendas, liderado equipos y movido KPIs, y que además entiende cómo se construye la herramienta.
-- **Perfil datos/software:** alguien que sabe qué pregunta de negocio hay detrás del dato y que llega con disciplina de ingeniería, experiencia real en modelado y la exigencia de 42.
-
-> Por la política de 42, el código del currículo se mantiene privado.
-
-</details>
-
-<details>
-<summary><b>🇬🇧 English</b></summary>
-
-## 🧭 The common thread
-First the **subsurface**, then the **store floor**, now **code**. The terrain changes; the job doesn't: turning messy signals into decisions that move results.
-
-| Stage | What I read | What I decided |
-|---|---|---|
-| 🪨 **Geology · PDVSA** | Well data and petrophysics, 3D subsurface models | How to characterize a reservoir and where to propose wells with incomplete information |
-| 🛍️ **Retail · Zara, H&M, IKEA, adidas, Apple** | Sales, stock, conversion, average ticket, UPT | What to move, who to back, how to open and scale |
-| 💻 **Software · 42 Madrid** | Problems with no given solution | How to build systems that automate those decisions |
-
-## 🛍️ Retail results
-- 🏬 Opened **H&M Mall Plaza Norte** as Commercial Manager (Santiago, 2019).
-- 📈 Omnichannel campaigns at **IKEA Chile**: **+68 % online sales** and **+46 % gross margin** in 18 months.
-- 🇨🇱 Part of the team that opened **South America's first IKEA store** (2022).
-- 👟 **Assistant Store Manager** at adidas (2024) and 🍎 **Sales Specialist** at Apple Puerta del Sol, Apple's flagship in Spain (2025).
-- 👥 Teams of 15+, managed through real KPIs.
+- 🏬 **H&M Commercial Manager** across four stores; opened **Mall Plaza Norte** in Santiago, 2019, leading teams of **60+ people** at flagship level.
+- 🇨🇱 **IKEA Chile**, Commercial Activity Leader and Shopkeeper: part of the team that opened **South America's first IKEA store** at Parque Arauco, 2022, with launch **+37% vs first-quarter forecast**.
+- 📈 IKEA omnichannel campaigns: **+68% online sales** and **+46% gross margin**.
+- 👟 **adidas Assistant Store Manager** and 🍎 **Apple Puerta del Sol Specialist**, flagship store in Spain: premium, service and operational detail.
+- 🧭 Commercial specialty: stock, sales, visual merchandising, reporting, conversion, ticket, UPT and sales per square metre KPIs.
 
 ## 🪨 Before retail
-**Geological engineer at PDVSA (Venezuela):** petrophysics, reservoir characterization and 3D structural and static modeling in the Orinoco Oil Belt and San Tomé Gas. My first school in making decisions with imperfect data.
+
+**Geological engineer, Universidad de Oriente.** At PDVSA I worked in petrophysics, reservoir characterization and 3D modelling in the Orinoco Oil Belt and San Tomé Gas. That engineering discipline — model, contrast, decide without total certainty — is what I now bring to data and operations.
 
 ## 🌱 Where I am now
-I've just started my path at **42 Madrid** (Fundación Telefónica), building the foundations from scratch, no shortcuts:
-- ✅ Passed the **Piscina**, a 26-day C bootcamp, where I served as team leader in coding challenges.
-- 🔧 **Common Core** underway: low-level C, memory management, algorithms and data structures.
-- 🛠️ **C · Shell · Python · Git · Linux**
-- 🤝 Peer-to-peer learning: I defend my code to peers and review theirs.
 
-I'd rather master the fundamentals than show half-built projects. I'll share here whatever I build outside the curriculum.
+At **42 Madrid** (Fundación Telefónica, Distrito Telefónica), Common Core since September 2026: low-level C, Shell, Git, Linux, memory management, algorithms and data structures, with peer-to-peer learning defending code to classmates. In parallel, Python and data analysis applied to retail.
 
-## 🚀 Where I'm heading
-I want to work where **business and data meet**: retail analytics, BI, demand planning and AI-driven operations automation. My focus: **stock forecasting, sales analysis and commercial planning with data and AI.**
+I build in public, with projects that show how I think and how I decide.
 
-## 🎯 What I bring, by role
-- **Commercial/operations roles:** someone who has opened stores, led teams and moved KPIs, and who understands how the tooling is built.
-- **Data/software roles:** someone who knows the business question behind the data, with engineering discipline, real modeling experience and 42's rigor.
+## 🚀 Live project
 
-> Per 42's policy, curriculum code is kept private.
+**[Executive Retail Operations Dashboards](https://github.com/diazrandy/executive-retail-operations-dashboards)**
 
-</details>
+Four bilingual ES/EN executive dashboards, with synthetic demonstration data, to decide in seconds:
 
-## 📫 Contacto / Contact
-[![Web](https://img.shields.io/badge/Web-diazrandy.github.io-blue?style=flat-square)](https://diazrandy.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-diazrandy-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diazrandy)
+1. **KPI Lab** — where the day stands vs day-adjusted target
+2. **Shift Planner** — who covers a large store counting every task
+3. **Stock Forecaster** — what to replenish today to avoid lost sales
+4. **Conversion Leak Detector** — where conversion leaks by day and hour, in euros, and which action fixes it
+
+Systems that communicate with each other — till, people counter, inventory, replenishment — turned into one decision, one action and a check time.
+
+## 🎯 Where I'm heading and where I'm a plus
+
+I want to work where **business and data meet**: retail analytics, BI, demand planning, commercial operations and AI automation.
+
+**Sectors where I add value from day one:** large-format and flagship retail, fashion, home, sport, consumer technology, retail SaaS, operations consulting and data teams that need a real bridge to the store floor.
+
+- **For operations:** someone who has opened stores, led teams and moved KPIs, and understands how the tool is built.
+- **For data/product:** someone who knows the business question behind the data and brings engineering discipline.
+
+## 📍 Contact
+
+Madrid, Spain · [diazrandy.github.io](https://diazrandy.github.io) · [LinkedIn](https://linkedin.com/in/diazrandy)
