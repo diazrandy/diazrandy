@@ -38,7 +38,7 @@ Construyo en público, con proyectos que muestran cómo pienso y cómo decido.
 
 **[Executive Retail Operations Dashboards](https://github.com/diazrandy/executive-retail-operations-dashboards)**
 
-Cinco dashboards ejecutivos bilingües ES/EN, con datos sintéticos de demostración, para decidir en segundos. Cada uno incorpora gráficos con datos del manager y comparativo objetivo frente a real, con el retorno de inversión cuantificado en dinero: la inversión no es crear dashboards, es el retorno económico de la decisión. [Gráficos para decidir ↗](https://diazrandy.github.io/executive-retail-operations-dashboards/graficos.html). Haz clic en cualquier miniatura para abrir la demo en vivo:
+Cinco dashboards ejecutivos bilingües ES/EN, con datos sintéticos de demostración, para decidir en segundos. Cada uno lleva en su primera pantalla, junto a la decisión, un comparativo nativo objetivo frente a real de su propio indicador, con el retorno de inversión cuantificado en dinero: la inversión no es crear dashboards, es el retorno económico de la decisión. Haz clic en cualquier miniatura para abrir la demo en vivo:
 
 | [![KPI Lab](assets/es/kpi-lab.svg)](https://diazrandy.github.io/executive-retail-operations-dashboards/) | [![Planificador de Turnos](assets/es/planificador-turnos.svg)](https://diazrandy.github.io/executive-retail-operations-dashboards/planificador.html) |
 |---|---|
