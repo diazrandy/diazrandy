@@ -38,14 +38,16 @@ I build in public, with projects that show how I think and how I decide.
 
 **[Executive Retail Operations Dashboards](https://github.com/diazrandy/executive-retail-operations-dashboards)**
 
-Four bilingual ES/EN executive dashboards, with synthetic demonstration data, to decide in seconds:
+Five bilingual ES/EN executive dashboards, with synthetic demonstration data, to decide in seconds. Click any thumbnail to open the live demo:
 
-1. **KPI Lab** — where the day stands vs day-adjusted target
-2. **Shift Planner** — who covers a large store counting every task
-3. **Stock Forecaster** — what to replenish today to avoid lost sales
-4. **Conversion Leak Detector** — where conversion leaks by day and hour, in euros, and which action fixes it
+| [![KPI Lab](assets/en/kpi-lab.svg)](https://diazrandy.github.io/executive-retail-operations-dashboards/) | [![Shift Planner](assets/en/shift-planner.svg)](https://diazrandy.github.io/executive-retail-operations-dashboards/planificador.html) |
+|---|---|
+| **[KPI Lab ↗](https://diazrandy.github.io/executive-retail-operations-dashboards/)** — where the day stands vs day-adjusted target | **[Shift Planner ↗](https://diazrandy.github.io/executive-retail-operations-dashboards/planificador.html)** — who covers a large store counting every task |
+| [![Stock Forecaster](assets/en/stock-forecaster.svg)](https://diazrandy.github.io/executive-retail-operations-dashboards/previsor.html) | [![Conversion Leak Detector](assets/en/conversion-leak-detector.svg)](https://diazrandy.github.io/executive-retail-operations-dashboards/detector.html) |
+| **[Stock Forecaster ↗](https://diazrandy.github.io/executive-retail-operations-dashboards/previsor.html)** — what to replenish today to avoid lost sales | **[Conversion Leak Detector ↗](https://diazrandy.github.io/executive-retail-operations-dashboards/detector.html)** — where conversion leaks by day and hour, in euros, and which action fixes it |
+| [![Store and Online, Together](assets/en/store-and-online.svg)](https://diazrandy.github.io/executive-retail-operations-dashboards/omnicanal.html) | **[Store and Online, Together ↗](https://diazrandy.github.io/executive-retail-operations-dashboards/omnicanal.html)** — how store and online sell as one: shared stock, click & collect and returns in store, without losing the sale |
 
-Systems that communicate with each other — till, people counter, inventory, replenishment — turned into one decision, one action and a check time.
+Systems that communicate with each other — till, people counter, inventory, replenishment and online orders — turned into one decision, one action and a check time.
 
 ## 🎯 Where I'm heading and where I'm a plus
 

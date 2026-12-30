@@ -38,14 +38,16 @@ Construyo en público, con proyectos que muestran cómo pienso y cómo decido.
 
 **[Executive Retail Operations Dashboards](https://github.com/diazrandy/executive-retail-operations-dashboards)**
 
-Cuatro dashboards ejecutivos bilingües ES/EN, con datos sintéticos de demostración, para decidir en segundos:
+Cinco dashboards ejecutivos bilingües ES/EN, con datos sintéticos de demostración, para decidir en segundos. Haz clic en cualquier miniatura para abrir la demo en vivo:
 
-1. **KPI Lab** — dónde está el día frente al objetivo ajustado por día
-2. **Shift Planner** — quién cubre una tienda grande contando todas las tareas
-3. **Stock Forecaster** — qué reponer hoy para no perder ventas
-4. **Conversion Leak Detector** — dónde se fuga la conversión por día y hora, en euros, y qué acción la corrige
+| [![KPI Lab](assets/es/kpi-lab.svg)](https://diazrandy.github.io/executive-retail-operations-dashboards/) | [![Planificador de Turnos](assets/es/planificador-turnos.svg)](https://diazrandy.github.io/executive-retail-operations-dashboards/planificador.html) |
+|---|---|
+| **[KPI Lab ↗](https://diazrandy.github.io/executive-retail-operations-dashboards/)** — dónde está el día frente al objetivo ajustado por día | **[Planificador de Turnos ↗](https://diazrandy.github.io/executive-retail-operations-dashboards/planificador.html)** — quién cubre una tienda grande contando todas las tareas |
+| [![Previsor de Stock](assets/es/previsor-stock.svg)](https://diazrandy.github.io/executive-retail-operations-dashboards/previsor.html) | [![Detector de Fugas de Conversión](assets/es/detector-fugas.svg)](https://diazrandy.github.io/executive-retail-operations-dashboards/detector.html) |
+| **[Previsor de Stock ↗](https://diazrandy.github.io/executive-retail-operations-dashboards/previsor.html)** — qué reponer hoy para no perder ventas | **[Detector de Fugas de Conversión ↗](https://diazrandy.github.io/executive-retail-operations-dashboards/detector.html)** — dónde se fuga la conversión por día y hora, en euros, y qué acción la corrige |
+| [![Tienda e Internet, Juntos](assets/es/tienda-e-internet.svg)](https://diazrandy.github.io/executive-retail-operations-dashboards/omnicanal.html) | **[Tienda e Internet, Juntos ↗](https://diazrandy.github.io/executive-retail-operations-dashboards/omnicanal.html)** — cómo tienda e internet venden como uno: stock compartido, recogida en tienda y devoluciones sin perder la venta |
 
-Sistemas que se comunican entre sí —caja, contador de personas, inventario, reposición— convertidos en una decisión, una acción y una hora de comprobación.
+Sistemas que se comunican entre sí —caja, contador de personas, inventario, reposición y pedidos online— convertidos en una decisión, una acción y una hora de comprobación.
 
 ## 🎯 Hacia dónde voy y dónde soy un plus
 
