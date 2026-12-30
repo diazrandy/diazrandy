@@ -38,7 +38,7 @@ I build in public, with projects that show how I think and how I decide.
 
 **[Executive Retail Operations Dashboards](https://github.com/diazrandy/executive-retail-operations-dashboards)**
 
-Five bilingual ES/EN executive dashboards, with synthetic demonstration data, to decide in seconds. Each carries, on its first screen next to the decision, a native target-versus-actual comparison of its own indicator, with return on investment quantified in money: the investment is not building dashboards, it is the financial return on the decision. Click any thumbnail to open the live demo:
+Five bilingual ES/EN executive dashboards, with synthetic demonstration data, to decide in seconds. Each carries, on its first screen next to the decision, one chart specific to that decision — deviation contribution by lever, staffing-deficit heat map, availability versus coverage, conversion-loss Pareto, digital demand versus capacity — with return on investment quantified in money: the investment is not building dashboards, it is the financial return on the decision. Click any thumbnail to open the live demo:
 
 | [![KPI Lab](assets/en/kpi-lab.svg)](https://diazrandy.github.io/executive-retail-operations-dashboards/) | [![Shift Planner](assets/en/shift-planner.svg)](https://diazrandy.github.io/executive-retail-operations-dashboards/planificador.html) |
 |---|---|
